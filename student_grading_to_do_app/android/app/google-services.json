@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "792135041677",
+    "project_id": "justdoit-8de29",
+    "storage_bucket": "justdoit-8de29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:792135041677:android:0e0ef9fba39cd4b10618c4",
+        "android_client_info": {
+          "package_name": "com.example.student_grading_to_do_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCU6zIvaW39JK0C6HXQu_4UGzJv69llikI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
